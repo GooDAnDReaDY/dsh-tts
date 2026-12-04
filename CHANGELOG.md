@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.46 (2026-12-04)
+
+- UI: добавлена нативная ссылка `⭐ Star on GitHub` в футер карточки настроек (`.dts-foot`, `starCta`, `en`/`zh`). (Refs: #247)
+
+## 0.4.45
+
+- Security: проверка `dsh-auth` cookie больше не использует захардкоженный список портов 3000/3080/3082 — авторитет вычисляется из `Host`, `socket.localPort` (или `DSH_PORT`/`PORT`) и bare loopback-хостов; cookie без `Host` не считается подтверждённым (Fixes: #242).
+
 ## 0.4.44 (2026-11-13)
 
 ### Refactored
