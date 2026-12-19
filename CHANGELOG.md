@@ -1,4 +1,9 @@
 # Changelog
+## 0.4.50 (2026-12-19)
+
+- DSH 0.3 Desktop (#254): one-click updater accepts the admitted owner Peer from DSH 0.3 WebServer for shell-forwarded requests without Origin/Referer/Sec-Fetch-Site; legacy checks remain.
+- Tests: added Desktop peer cases.
+
 ## 0.4.49 (2026-12-14)
 
 - Fix: SSML-стиль применяется тем же валидируемым helper'ом `wrapSsmlEmotion`, который раньше вызывался только тестами; Azure получает `<mstts:express-as>` с проверенным стилем и языком (#252).
