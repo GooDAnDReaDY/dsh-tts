@@ -12,11 +12,8 @@ credentials.yaml
 *.tgz
 
 # Internal documentation and platform configs
-.gitea/
-docs/architecture/
-docs/deployment/
 docs/plans/
-docs/testing/
 task_plan.md
 findings.md
 progress.md
+openwiki/
